@@ -2,7 +2,7 @@
 --------
 Задачи этого проекта: создать распределенную систему поиска предельных циклов, автоматизировать подбор начальных данных, визуализировать результаты.
 
-Разработка производится в [CLion](https://www.jetbrains.com/clion/) на чистом Си с использованием [MPI](https://ru.wikipedia.org/wiki/Message_Passing_Interface), система сборки [CMake](https://cmake.org/), для визуализации используется [OpenGL](https://www.opengl.org/).
+Разработка производится в [CLion](https://www.jetbrains.com/clion/) на чистом Си с использованием [MPI](https://ru.wikipedia.org/wiki/Message_Passing_Interface), система сборки [CMake](https://cmake.org/).
 
 Разработчики
 ------------
